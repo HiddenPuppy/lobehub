@@ -58,11 +58,4 @@ export const COMING_SOON_PLATFORMS: ChannelPlatformDefinition[] = [
     name: 'WhatsApp',
     schema: [],
   },
-  {
-    comingSoon: true,
-    connectionMode: 'webhook',
-    id: 'imessage',
-    name: 'iMessage',
-    schema: [],
-  },
 ];
